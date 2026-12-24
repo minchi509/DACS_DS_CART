@@ -1,0 +1,9 @@
+# Thư viện cần cho pc_run (đã thử với các phiên bản trong ngoặc)
+numpy>=1.26        # (2.5.3)
+pandas>=2.1        # (3.0.5)
+scipy>=1.11        # (1.18.1)
+scikit-learn>=1.3  # (1.9.1)
+matplotlib>=3.8
+openpyxl>=3.1
+xgboost>=2.0       # (3.4.1) mô hình XGBoost cho CRS; thiếu thì code dùng GradientBoosting thay thế
+shap>=0.44         # (0.54.1) chỉ để đối chiếu; giá trị SHAP trong báo cáo do code tự tính chính xác

@@ -1,0 +1,26 @@
+{
+  "results_dir": "results",
+  "data": {
+    "stanford_discovery": "data/stanford/Yescarta-Cohort-Data.csv",
+    "stanford_validation": "data/stanford/Yescarta-Validation-Cohort-Data.csv",
+    "stanford_qpcr": "data/stanford/Yescarta-qPCR-Results.csv",
+    "cibmtr": "data/cibmtr/in2001b_all.sas7bdat",
+    "vin_long": "results/task2/cart_cleaned.csv",
+    "vin_patients": "results/task2/cart_patients.csv"
+  },
+  "cibmtr": {
+    "cv_repeats": 20,
+    "n_perm": 2000,
+    "n_boot": 2000,
+    "shap_background": 50
+  },
+  "forecast": {
+    "niters": 400,
+    "ft_iters": 100,
+    "seeds": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+  },
+  "iteration_study": {
+    "iters": [400, 1000, 2000],
+    "seeds": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+  }
+}
